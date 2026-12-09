@@ -1,0 +1,21 @@
+{
+  "format": "example-decision-table/1",
+  "subject": "sample records inventory",
+  "columns": [
+    "record_type",
+    "retention_requirement",
+    "decision"
+  ],
+  "rows": [
+    [
+      "expired_notice",
+      "disposal_permitted",
+      "discard"
+    ],
+    [
+      "auditable_event",
+      "preservation_required",
+      "discard_without_record"
+    ]
+  ]
+}

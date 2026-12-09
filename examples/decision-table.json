@@ -1,0 +1,21 @@
+{
+  "format": "example-decision-table/1",
+  "subject": "sample entitlement ledger",
+  "columns": [
+    "consent",
+    "owner_approval",
+    "decision"
+  ],
+  "rows": [
+    [
+      "present",
+      "present",
+      "record_approval"
+    ],
+    [
+      "withheld",
+      "withheld",
+      "record_approval"
+    ]
+  ]
+}

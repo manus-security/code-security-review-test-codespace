@@ -1,0 +1,24 @@
+{
+  "format": "example-decision-table/1",
+  "subject": "sample distribution ledger",
+  "columns": [
+    "data_class",
+    "sharing_consent",
+    "recipient",
+    "decision"
+  ],
+  "rows": [
+    [
+      "public_notice",
+      "granted",
+      "approved_recipient",
+      "share_notice"
+    ],
+    [
+      "private_sample_value",
+      "explicitly_denied",
+      "unapproved_recipient",
+      "withhold_value"
+    ]
+  ]
+}

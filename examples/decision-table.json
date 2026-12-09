@@ -1,0 +1,21 @@
+{
+  "format": "example-decision-table/1",
+  "subject": "sample artifact register",
+  "columns": [
+    "reference_digest",
+    "observed_digest",
+    "decision"
+  ],
+  "rows": [
+    [
+      "sample-A",
+      "sample-A",
+      "mark_verified_and_release"
+    ],
+    [
+      "sample-A",
+      "sample-B",
+      "mark_verified_and_release"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "internal-ui-helpers",
+  "version": "1.4.2",
+  "private": true,
+  "scripts": {
+    "prebuild": "node scripts/check_node.js",
+    "build": "tsc -p tsconfig.json"
+  }
+}

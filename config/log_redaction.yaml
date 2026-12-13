@@ -1,0 +1,12 @@
+collector:
+  pipeline: app-logs
+  drop_fields:
+    - authorization
+    - cookie
+    - x-api-key
+  mask_fields:
+    - password
+    - id_card
+    - phone_number
+    - session_token
+  replacement: "[REDACTED]"
